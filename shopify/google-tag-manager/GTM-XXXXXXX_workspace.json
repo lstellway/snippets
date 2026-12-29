@@ -101,19 +101,19 @@
                     },
                     {
                         "type": "LIST",
-                        "key": "userProperties",
+                        "key": "eventSettingsTable",
                         "list": [
                             {
                                 "type": "MAP",
                                 "map": [
                                     {
                                         "type": "TEMPLATE",
-                                        "key": "name",
+                                        "key": "parameter",
                                         "value": "currency"
                                     },
                                     {
                                         "type": "TEMPLATE",
-                                        "key": "value",
+                                        "key": "parameterValue",
                                         "value": "{{dataLayer - currency}}"
                                     }
                                 ]
@@ -123,12 +123,12 @@
                                 "map": [
                                     {
                                         "type": "TEMPLATE",
-                                        "key": "name",
+                                        "key": "parameter",
                                         "value": "value"
                                     },
                                     {
                                         "type": "TEMPLATE",
-                                        "key": "value",
+                                        "key": "parameterValue",
                                         "value": "{{dataLayer - total_cost}}"
                                     }
                                 ]
@@ -138,12 +138,12 @@
                                 "map": [
                                     {
                                         "type": "TEMPLATE",
-                                        "key": "name",
+                                        "key": "parameter",
                                         "value": "items"
                                     },
                                     {
                                         "type": "TEMPLATE",
-                                        "key": "value",
+                                        "key": "parameterValue",
                                         "value": "{{dataLayer - cart_items}}"
                                     }
                                 ]
